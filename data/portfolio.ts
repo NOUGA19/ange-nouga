@@ -37,7 +37,7 @@ const identity = {
   whatsappNumber: "237699508286",
   email: "angemfangnia@gmail.com",
   links: {
-    linkedin: "https://linkedin.com",
+    linkedin: "https://www.linkedin.com/in/ange-nouga-mfangnia/",
     github: "https://github.com/MFANGNIA",
     gitlab: "https://gitlab.com/mfangnia",
     portfolio: site.url,
