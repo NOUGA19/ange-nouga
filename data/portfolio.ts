@@ -43,7 +43,7 @@ const identity = {
     portfolio: site.url,
   },
   /** Place ton CV dans /public sous ce nom pour activer le bouton de téléchargement. */
-  cvPath: "/cv-ange-nouga.pdf",
+  cvPath: "/cv-ange-mfangnia.pdf",
 };
 
 /* -------------------------------------------------------------------------- */
