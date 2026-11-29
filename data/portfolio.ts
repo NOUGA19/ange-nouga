@@ -208,7 +208,12 @@ const projects: Project[] = [
         },
       },
     ],
-    links: [],
+    links: [
+      {
+        label: { fr: "Voir la plateforme Alumni", en: "Visit the Alumni platform" },
+        href: "https://alumni.enspm.net/",
+      },
+    ],
     context: {
       fr: [
         "L'ENSPM a besoin d'une plateforme d'information pour ses anciens élèves : profils, annuaire et opportunités.",
