@@ -16,6 +16,17 @@ export interface ProjectLink {
   href: string;
 }
 
+/** Vidéo de démonstration : soit un fichier dans /public, soit une vidéo YouTube. */
+export interface ProjectVideo {
+  /** Chemin d'un fichier dans /public, ex. "/videos/dgi-chatbot.mp4" */
+  src?: string;
+  /** Image affichée avant la lecture, ex. "/videos/dgi-chatbot.jpg" (optionnelle) */
+  poster?: string;
+  /** Identifiant d'une vidéo YouTube (la partie après "v="), à utiliser à la place de src */
+  youtubeId?: string;
+  caption: Localized<string>;
+}
+
 export interface Project {
   id: string;
   category: Category;
@@ -26,6 +37,7 @@ export interface Project {
   stack: string[];
   lanes: FlowLane[];
   links: ProjectLink[];
+  video?: ProjectVideo;
   /** Étape 1 — Contexte & Problème */
   context: Localized<string[]>;
   /** Étape 2 — Analyse & Architecture */
@@ -113,6 +125,7 @@ export interface UiStrings {
     architecture: string;
     stack: string;
     links: string;
+    demo: string;
     prev: string;
     next: string;
     close: string;

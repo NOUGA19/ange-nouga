@@ -191,6 +191,38 @@ export function CaseStudyModal({ project, onClose }: CaseStudyModalProps) {
             </div>
           ) : null}
 
+          {isLast && project.video ? (
+            <figure className="mt-6">
+              <p className="mb-2 font-mono text-[11px] uppercase tracking-widest text-muted">
+                {ui.caseStudy.demo}
+              </p>
+              {project.video.youtubeId ? (
+                <div className="aspect-video overflow-hidden rounded-xl border border-border bg-black">
+                  <iframe
+                    src={`https://www.youtube-nocookie.com/embed/${project.video.youtubeId}`}
+                    title={t(project.video.caption)}
+                    loading="lazy"
+                    allow="accelerometer; encrypted-media; picture-in-picture"
+                    allowFullScreen
+                    className="h-full w-full"
+                  />
+                </div>
+              ) : project.video.src ? (
+                <video
+                  key={project.video.src}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster={project.video.poster}
+                  className="w-full rounded-xl border border-border bg-black"
+                >
+                  <source src={project.video.src} type="video/mp4" />
+                </video>
+              ) : null}
+              <figcaption className="mt-2 text-xs text-muted">{t(project.video.caption)}</figcaption>
+            </figure>
+          ) : null}
+
           {isLast ? (
             <div className="mt-6">
               <p className="mb-2 font-mono text-[11px] uppercase tracking-widest text-muted">

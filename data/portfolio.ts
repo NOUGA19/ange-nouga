@@ -127,6 +127,13 @@ const projects: Project[] = [
       },
     ],
     links: [],
+    video: {
+      youtubeId: "ZecK_kTVGGE",
+      caption: {
+        fr: "Démonstration : le chatbot interrogeant la doctrine fiscale, avec réponses sourcées.",
+        en: "Demo: the chatbot querying the tax doctrine, with sourced answers.",
+      },
+    },
     context: {
       fr: [
         "Les agents de la Direction Générale des Impôts doivent retrouver des dispositions précises dans une réglementation fiscale volumineuse. La recherche manuelle prend du temps.",
@@ -350,6 +357,10 @@ const projects: Project[] = [
     ],
     links: [
       {
+        label: { fr: "Voir le site SAARE TECH", en: "Visit the SAARE TECH site" },
+        href: "https://www.saaretech.com/",
+      },
+      {
         label: { fr: "Voir le site SAN NO'O", en: "Visit the SAN NO'O site" },
         href: "https://www.sannoo.org",
       },
@@ -357,11 +368,11 @@ const projects: Project[] = [
     context: {
       fr: [
         "SAN NO'O (transport, logistique, BTP et services industriels au Cameroun) avait besoin d'un site vitrine professionnel en production.",
-        "SAARE TECH avait besoin que son site soit accessible en français et en anglais.",
+        "SAARE TECH conçoit des solutions technologiques innovantes pour les entreprises et les particuliers, et propose des formations en informatique et en technologie. Son site devait être accessible en français et en anglais.",
       ],
       en: [
         "SAN NO'O (transport, logistics, construction and industrial services in Cameroon) needed a professional showcase website in production.",
-        "SAARE TECH needed its website to be available in both French and English.",
+        "SAARE TECH designs innovative technology solutions for businesses and individuals, and offers IT and technology training. Its website needed to be available in both French and English.",
       ],
     },
     analysis: {
@@ -700,6 +711,7 @@ const fr: UiStrings = {
     architecture: "Schéma d'architecture",
     stack: "Stack technique",
     links: "Liens",
+    demo: "Démonstration",
     prev: "Précédent",
     next: "Suivant",
     close: "Fermer",
@@ -812,6 +824,7 @@ const en: UiStrings = {
     architecture: "Architecture diagram",
     stack: "Tech stack",
     links: "Links",
+    demo: "Demo",
     prev: "Previous",
     next: "Next",
     close: "Close",
