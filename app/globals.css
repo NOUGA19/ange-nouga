@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Design tokens — canaux RGB pour permettre les modificateurs d'opacité Tailwind.
+ * --accent        : couleur d'accentuation de la charte (#059669 clair / #10B981 sombre),
+ *                   utilisée pour les points, bordures et indicateurs.
+ * --accent-strong : variante pour le TEXTE et les BOUTONS afin de garantir le contraste WCAG AA
+ *                   (#047857 en clair, #10B981 en sombre).
+ */
+:root {
+  --bg: 248 250 252; /* #F8FAFC */
+  --card: 255 255 255; /* #FFFFFF */
+  --border: 226 232 240; /* #E2E8F0 */
+  --fg: 15 23 42; /* #0F172A */
+  --muted: 71 85 105; /* #475569 */
+  --accent: 5 150 105; /* #059669 */
+  --accent-strong: 4 120 87; /* #047857 */
+  --on-accent: 255 255 255;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: 11 15 25; /* #0B0F19 */
+  --card: 17 24 39; /* #111827 */
+  --border: 31 41 55; /* #1F2937 */
+  --fg: 249 250 251; /* #F9FAFB */
+  --muted: 156 163 175; /* #9CA3AF */
+  --accent: 16 185 129; /* #10B981 */
+  --accent-strong: 16 185 129; /* #10B981 */
+  --on-accent: 11 15 25;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--fg));
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Grille de points discrète en arrière-plan du hero */
+.bg-grid {
+  background-image: radial-gradient(rgb(var(--border)) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+:focus-visible {
+  outline: 2px solid rgb(var(--accent-strong));
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: rgb(var(--accent) / 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
